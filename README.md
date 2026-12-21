@@ -8,7 +8,7 @@
 
 https://github.com/114514logic/classplan-releases/releases/latest
 
-v1.8.0 及之后的版本会在打开应用时检查本仓库的最新 Release，也可以在应用内“设置 → 软件更新”手动检查。发现新版本后，点击下载并安装；Android 系统仍会要求确认一次。
+v1.9.0 及之后的版本会在打开应用时检查本仓库的最新 Release，也可以在应用内“设置 → 软件更新”手动检查。发现新版本后，点击下载并安装；Android 系统仍会要求确认一次。
 
 ## Release 文件
 
@@ -23,7 +23,7 @@ v1.8.0 及之后的版本会在打开应用时检查本仓库的最新 Release�
 {
   "versionCode": 9,
   "versionName": "1.6.2",
-  "apkUrl": "https://github.com/114514logic/classplan-releases/releases/download/v1.8.0/classplan.apk",
+  "apkUrl": "https://github.com/114514logic/classplan-releases/releases/download/v1.9.0/classplan.apk",
   "sha256": "...",
   "notes": "..."
 }
